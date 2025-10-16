@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|c:\\users\\hello\\downloads\\telegram desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|solutionrelative:parct7_ver2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|c:\\users\\hello\\downloads\\telegram desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|solutionrelative:parct7_ver2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|c:\\users\\hello\\downloads\\telegram desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|solutionrelative:parct7_ver2\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|c:\\users\\hello\\downloads\\telegram desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9557ED-8EB5-40F5-AEC8-728F19CD891F}|parct7_ver2\\parct7_ver2.csproj|solutionrelative:parct7_ver2\\pacient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\Doctor.cs",
+              "RelativeDocumentMoniker": "parct7_ver2\\Doctor.cs",
+              "ToolTip": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\Doctor.cs",
+              "RelativeToolTip": "parct7_ver2\\Doctor.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAADwv1UAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:40:20.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "parct7_ver2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "parct7_ver2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAwwJwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:36:36.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pacient.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\Pacient.cs",
+              "RelativeDocumentMoniker": "parct7_ver2\\Pacient.cs",
+              "ToolTip": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\Pacient.cs",
+              "RelativeToolTip": "parct7_ver2\\Pacient.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwHcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T13:38:54.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "parct7_ver2\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\hello\\Downloads\\Telegram Desktop\\parct7_ver2\\parct7_ver2\\parct7_ver2\\MainWindow.xaml",
+              "RelativeToolTip": "parct7_ver2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T17:36:37.988Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
